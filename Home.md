@@ -4,7 +4,7 @@ The purpose of the Master Facilitator List+ is to enable different groups of per
 
 ## Emergency contacts
 
-1. Call Jake on WhatsApp (Konstantin, Claire, and Janica have his number).
+1. Call Jake on WhatsApp. Konstantin, Claire, and Janica have his number.
 2. Send Jake an email or WhatsApp message.
 3. Email tech@agency.fund.
 
