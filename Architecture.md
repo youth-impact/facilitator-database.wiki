@@ -24,4 +24,4 @@ Contains the R code that reads and writes the data on the Google Sheets. The rep
 
 ## Conceptual schematic
 
-![facilitator_database_schematic](https://github.com/youth-impact/facilitator_database/assets/2295314/d38346ab-37b5-4ac6-8b3a-9a5a6273c9db)
+<img src="https://github.com/youth-impact/facilitator_database/assets/2295314/d38346ab-37b5-4ac6-8b3a-9a5a6273c9db" alt="facilitator_database_schematic" width="400"/>
