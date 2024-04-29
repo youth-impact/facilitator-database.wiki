@@ -16,6 +16,12 @@ Contains the previous version of the faciliator data and the view definitions. U
 
 Contains the R code that reads and writes the data on the Google Sheets. The repository uses GitHub Actions to run the code and to send an email about whether the run was successful. The repository is public but contains no sensitive information and provides no way for an unauthorized user to view the Google Sheets.
 
+* .github/workflows/ci.yaml: GitHub Actions workflow that runs the code and sends emails conveying the outcome.
+* DESCRIPTION: Used by ci.yaml to determine which R packages to install to run the code.
+* code/setup.R: Loads packages, parameters, and functions used by update_views.R.
+* code/update_views.R: Script run by ci.yaml to update the views.
+* params/params.yaml: Parameters used by the code to update the views.
+
 ## Conceptual schematic
 
 ![facilitator_database_schematic](https://github.com/youth-impact/facilitator_database/assets/2295314/d38346ab-37b5-4ac6-8b3a-9a5a6273c9db)
