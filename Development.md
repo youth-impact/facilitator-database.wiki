@@ -10,4 +10,4 @@ When fixing bugs or adding features, the suggested workflow is:
 4. Create a pull request on the GitHub repo to merge the testing branch into the main branch.
 5. When fully satisfied, merge the pull request.
 
-To run the code locally, first open R or RStudio to the project directory. Next run `source(file.path('code', 'setup.R'))`, which should load all the functions and parameters. When asked to authenticate with Google Drive, select youthimpactautomation@gmail.com. Next run `update_views(params)` and see what happens.
+To run the code locally, first open R or RStudio to the project directory. Next run `source(file.path('code', 'setup.R'))`, which should load all the functions and parameters. When asked to authenticate with Google Drive, select data-traffic@youth-impact.org. Next run `update_views(params)` and see what happens.
