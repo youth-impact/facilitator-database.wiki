@@ -1,4 +1,4 @@
-_Unless noted otherwise, maintenance should be done from your own Youth Impact Google account, not from youthimpactautomation@gmail.com._
+_Unless noted otherwise, maintenance should be done from your own Youth Impact Google account, not from data-traffic@youth-impact.org._
 
 ## Enable or disable automatic updates of the views
 
@@ -25,10 +25,10 @@ _Unless noted otherwise, maintenance should be done from your own Youth Impact G
 8. In the first row of the new column, enter the group’s name.
 9. In each of the other rows, enter “show” or “hide” (without quotes) indicating whether the group should see rows of the data for which the corresponding column_name has the corresponding column_value.
 10. In the viewers sheet, enter the name and email address for each individual of the new group in the viewer_name and viewer_email columns, along with the group’s name in the group_id column.
-11. Sign in to Google Drive as [youthimpactautomation@gmail.com](mailto:youthimpactautomation@gmail.com).
+11. Sign in to Google Drive as data-traffic@youth-impact.org.
 12. In the facilitator_database folder, create a blank spreadsheet.
 13. Name the spreadsheet whatever you want. The name will be changed the next time the code runs.
-14. Click on Share, add [googledrive@youth-impact-360318.iam.gserviceaccount.com](mailto:googledrive@youth-impact-360318.iam.gserviceaccount.com) as an editor, and click Send.
+14. Click on Share, add googledrive@youth-impact-360318.iam.gserviceaccount.com as an editor, and click Send.
 15. Copy the URL of the new spreadsheet.
 16. Go back to the facilitator_database_main file, to the groups sheet, and paste the URL in the corresponding row in the file_url column.
 17. Sign out of Google Drive.
@@ -40,7 +40,7 @@ _Unless noted otherwise, maintenance should be done from your own Youth Impact G
 3. In the show_columns sheet, delete the column corresponding to that group.
 4. In the hide_rows sheet, delete the column corresponding to that group.
 5. In the viewers sheet, delete the rows corresponding to that group.
-6. Sign into Google Drive as [youthimpactautomation@gmail.com](mailto:youthimpactautomation@gmail.com).
+6. Sign into Google Drive as data-traffic@youth-impact.org.
 7. In the faciliator_database folder, delete the Google Sheet corresponding to that group.
 8. Sign out of Google Drive.
 
