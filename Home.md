@@ -10,4 +10,4 @@ The purpose of the Master Facilitator List+ is to enable different groups of per
 
 ## Login info for Agency Fund team members
 
-If necessary for 2FA, the youthimpactautomation@gmail.com item in BitWarden contains backup codes in the notes field.
+If necessary for 2FA, the data-traffic@youth-impact.org item in BitWarden contains backup codes in the notes field.
