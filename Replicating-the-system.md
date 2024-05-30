@@ -3,13 +3,13 @@ _This section is kept for archival purposes, but should no longer be necessary, 
 ## 0. Do not replicate these important steps
 
 1. Sign out of all Google accounts.
-2. Sign into [youthimpactautomation@gmail.com](mailto:youthimpactautomation@gmail.com)’s Gmail account.
+2. Sign into data-traffic@youth-impact.org’s Gmail account.
 3. Go to Settings → Forwarding and POP/IMAP, then enable forwarding to tech@agency.fund and mark Gmail’s copy as read. This will ensure that emails related to the Google Apps Script and to GitHub Actions are seen immediately.
 
 ## 1. Set up the main Google Sheet
 
 1. Sign out of all Google accounts.
-2. Sign into [youthimpactautomation@gmail.com](mailto:youthimpactautomation@gmail.com)’s Google Drive.
+2. Sign into data-traffic@youth-impact.org’s Google Drive.
 3. Create a new folder called mfl_test.
 4. Open the facilitator_database_main Google Sheet.
 5. Click on File → Make a copy.
@@ -34,7 +34,7 @@ _This section is kept for archival purposes, but should no longer be necessary, 
     1. Choose which function to run: at_change
     2. Select event type: On change
     3. Click Save.
-4. In the window that pops up, choose the [youthimpactautomation@gmail.com](mailto:youthimpactautomation@gmail.com) account, click Advanced, click “Go to webhook (unsafe)”, then click Allow.
+4. In the window that pops up, choose the data-traffic@youth-impact.org account, click Advanced, click “Go to webhook (unsafe)”, then click Allow.
 
 ## 3. Set up the mirror Google Sheet
 
@@ -60,7 +60,7 @@ _This section is kept for archival purposes, but should no longer be necessary, 
     4. Click Create fork.
 3. On the repository’s main page, click Settings, then Collaborators and teams, then Add teams.
 4. In the Search box, enter wheel, select the youth-impact/wheel team, select the Write role, then click Add.
-5. In a separate tab, go to the credentials folder of [youthimpactautomation@gmail.com](mailto:youthimpactautomation@gmail.com)’s Google Drive, and copy the contents of youth-impact-360318-27f76eed7e29.json.
+5. In a separate tab, go to the credentials folder of data-traffic@youth-impact.org’s Google Drive, and copy the contents of youth-impact-360318-27f76eed7e29.json.
 6. On the repository’s Settings page, click Secrets, then Actions, then New repository secret.
     1. Name: GOOGLE_TOKEN
     2. Secret: Paste the text you just copied.
@@ -95,7 +95,7 @@ _This section is kept for archival purposes, but should no longer be necessary, 
 2. Click on “4. Export”, then scroll down and click “Advanced: publishing form and dataset data to the cloud”. If necessary, click “Click to enable this feature”.
 3. Next to the appropriate dataset, click Configure.
 4. Next to GOOGLE SPREADSHEETS, click “+ Add connection”.
-5. If a window pops up, choose the [youthimpactautomation@gmail.com](mailto:youthimpactautomation@gmail.com) account and click Allow.
+5. If a window pops up, choose the data-traffic@youth-impact.org account and click Allow.
 6. Click “Select a Google Spreadsheet” and select the mfl_test_main file.
 7. In the box for the New Google Spreadsheets connection:
     1. Click “Add all” for field mapping.
@@ -106,5 +106,5 @@ _This section is kept for archival purposes, but should no longer be necessary, 
 ## 7. Enable the replicated system
 
 1. In the github sheet of the mfl_test_main file, change the value below enabled from 0 to 1.
-2. Sign out of [youthimpactautomation@gmail.com](mailto:youthimpactautomation@gmail.com)’s Google account.
+2. Sign out of data-traffic@youth-impact.org’s Google account.
 3. Sit back and relax.
