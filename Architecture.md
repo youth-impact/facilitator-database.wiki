@@ -20,7 +20,7 @@ Contains the R code that reads and writes the data on the Google Sheets. The rep
 * DESCRIPTION: Used by ci.yaml to determine which R packages to install to run the code.
 * code/setup.R: Loads packages, parameters, and functions used by update_views.R.
 * code/update_views.R: Script run by ci.yaml to update the views.
-* params/params.yaml: Parameters used by the code to update the views.
+* params.yaml: Parameters used by the code to update the views.
 
 ## Conceptual schematic
 
