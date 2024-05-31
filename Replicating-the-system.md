@@ -60,7 +60,7 @@ _This section is kept for archival purposes, but should no longer be necessary, 
     4. Click Create fork.
 3. On the repository’s main page, click Settings, then Collaborators and teams, then Add teams.
 4. In the Search box, enter wheel, select the youth-impact/wheel team, select the Write role, then click Add.
-5. In a separate tab, go to the credentials folder of data-traffic@youth-impact.org’s Google Drive, and copy the contents of youth-impact-360318-27f76eed7e29.json.
+5. In a separate tab, go to the credentials folder of data-traffic@youth-impact.org’s Google Drive, and copy the contents of youth-impact-425012-89d13218c49d.json.
 6. On the repository’s Settings page, click Secrets, then Actions, then New repository secret.
     1. Name: GOOGLE_TOKEN
     2. Secret: Paste the text you just copied.
