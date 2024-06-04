@@ -1,9 +1,9 @@
-Replace "{{country}}" with the name of the country, as appropriate.
+Replace {{country}} with the name of the country, as appropriate.
 
-## 1. Set up the main Google Sheet
+## 1. Set up the Google Drive folder
 
 1. Sign out of all Google accounts.
-1. Sign into data-traffic@youth-impact.org’s Google Drive.
+1. Sign into data-traffic@youth-impact.org's Google Drive.
 1. Create a new folder called facilitator_database_{{country}}.
 1. In the new folder, click Share and add facilitator-database-user@youth-impact-425012.iam.gserviceaccount.com as an Editor.
 1. In the new folder, create two blank spreadsheets and them
@@ -12,27 +12,33 @@ Replace "{{country}}" with the name of the country, as appropriate.
 
 ========================================
 
-## 1. Set up the main Google Sheet
+## 1. Set up the main Google Sheets
+
+1. In the facilitator_database_botswana folder, open the facilitator_database_main Google Sheet.
+1. Click on File → Make a copy.
+    1. Name: fac_db_{{country}}_production_main
+    1. Folder: facilitator_database_{{country}}
+    1. Click Make a copy.
+1. Go back to facilitator_database_main and again click on File → Make a copy.
+    1. Name: fac_db_{{country}}_testing_main
+    1. Folder: facilitator_database_{{country}}
+    1. Click Make a copy.
+1. Close the facilitator_database_main Google Sheet.
+1. In fac_db_{{country}}_production_main, make the following changes:
+    1. In the github worksheet:
+        1. Cell below enabled: 0
+        1. environment
+        1. country
+    1. In the groups worksheet: delete the values in the file_url column.
+    1. In the data worksheet: select all and delete.
+    1. Use the instructions in the Maintenance section above to make any desired changes to the other sheets. For example, you may wish to remove most of the groups and most or all of the viewers.
+    1. Click on Share and add your Youth Impact Google account as an Editor.
 
 
 
 
-4. Open the facilitator_database_main Google Sheet.
-5. Click on File → Make a copy.
-    1. Name: mfl_test_main
-    2. Folder: mfl_test
-    3. Click Make a copy.
-6. Close the facilitator_database_main Google Sheet.
-7. In the github sheet of the new file, change the following:
-    1. Cell below enabled: 0
-    2. Cell below repo_url: https://github.com/youth-impact/mfl_test
-8. In the groups sheet of the new file: delete the values in the file_url column.
-9. In the data sheet of the new file: select all and delete.
-10. Use the instructions in the Maintenance section above to make any desired changes to the other sheets. For example, you may wish to remove most of the groups and most or all of the viewers.
-11. Click on Share, enter facilitator-database-user@youth-impact-425012.iam.gserviceaccount.com in the box for Add people and groups, select Editor, then click Send.
-12. Click on Share and add your Youth Impact Google account as an Editor.
 
-## 2. Add triggers for the Google Apps Script
+## 2. Add triggers for the Apps Script
 
 1. In the mfl_test_main file, click on Extensions → Apps Script.
 2. On the left side of the page, click Triggers.
@@ -42,11 +48,7 @@ Replace "{{country}}" with the name of the country, as appropriate.
     3. Click Save.
 4. In the window that pops up, choose the data-traffic@youth-impact.org account, click Advanced, click “Go to webhook (unsafe)”, then click Allow.
 
-## 3. Set up the mirror Google Sheet
-
-1. In the mfl_test Google Drive folder, create a blank spreadsheet and name it mfl_test_mirror.
-
-## 4. Set up the Google Sheets for the views
+## 4. Set up Google Sheets for the views
 
 1. In the mfl_test Google Drive folder, create a blank spreadsheet for each group in the groups sheet of the mfl_test_main file.
     1. Name each file according to its group_id.
