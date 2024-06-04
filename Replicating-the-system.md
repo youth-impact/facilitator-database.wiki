@@ -23,7 +23,7 @@ _This section is kept for archival purposes, but should no longer be necessary, 
 8. In the groups sheet of the new file: delete the values in the file_url column.
 9. In the data sheet of the new file: select all and delete.
 10. Use the instructions in the Maintenance section above to make any desired changes to the other sheets. For example, you may wish to remove most of the groups and most or all of the viewers.
-11. Click on Share, enter “googledrive@youth-impact-360318.iam.gserviceaccount.com” in the box for Add people and groups, select Editor, then click Send.
+11. Click on Share, enter “facilitator-database-user@youth-impact-425012.iam.gserviceaccount.com” in the box for Add people and groups, select Editor, then click Send.
 12. Click on Share and add your Youth Impact Google account as an Editor.
 
 ## 2. Add triggers for the Google Apps Script
@@ -40,14 +40,14 @@ _This section is kept for archival purposes, but should no longer be necessary, 
 
 1. In the mfl_test Google Drive folder, create a blank spreadsheet and name it mfl_test_mirror.
 2. In the mirror file, create the following sheets and leave them empty: groups, show_columns, hide_rows, sorting, viewers, data.
-3. Click on Share, enter “googledrive@youth-impact-360318.iam.gserviceaccount.com” in the box for Add people and groups, select Editor, then click Send.
+3. Click on Share, enter “facilitator-database-user@youth-impact-425012.iam.gserviceaccount.com” in the box for Add people and groups, select Editor, then click Send.
 
 ## 4. Set up the Google Sheets for the views
 
 1. In the mfl_test Google Drive folder, create a blank spreadsheet for each group in the groups sheet of the mfl_test_main file.
     1. Name each file according to its group_id.
     2. Rename Sheet1 to the value specified for view_sheet_name in the params.yaml file in the GitHub repository, e.g., “Cases”.
-    3. In each view file, click on Share, enter “googledrive@youth-impact-360318.iam.gserviceaccount.com” in the box for Add people and groups, select Editor, then click Send.
+    3. In each view file, click on Share, enter “facilitator-database-user@youth-impact-425012.iam.gserviceaccount.com” in the box for Add people and groups, select Editor, then click Send.
 2. Copy the URL for each view file into the appropriate row of the file_url column of the groups sheet of the mfl_test_main file.
 
 ## 5. Set up the GitHub repository
