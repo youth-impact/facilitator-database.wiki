@@ -66,12 +66,16 @@ Replace {{country}} with the name of the country, as appropriate.
 
 ====================
 
-## 4. (TODO) Set up the views Google Sheets
+## 4. Set up the views Google Sheets
 
-1. In the mfl_test Google Drive folder, create a blank spreadsheet for each group in the groups sheet of the mfl_test_main file.
-    1. Name each file according to its group_id.
-    1. Rename Sheet1 to the value specified for view_sheet_name in the params.yaml file in the GitHub repository, e.g., “Cases”.
-1. Copy the URL for each view file into the appropriate row of the file_url column of the groups sheet of the mfl_test_main file.
+1. In the fac_db_{{country}}_production folder, create a blank spreadsheet for each group in the groups worksheet of fac_db_{{country}}_production_main.
+    1. Name each file according to its group_id, but don't worry too much about the name right now, because the file will be renamed once the code runs.
+    1. Rename Sheet1 to the value specified for view_sheet_name in the params.yaml file in the GitHub repository, e.g., "Cases".
+    1. Copy the URL for each view file into the appropriate row of the file_url column of the groups worksheet.
+1. In the fac_db_{{country}}_testing folder, create a blank spreadsheet for each group in the groups worksheet of fac_db_{{country}}_testing_main.
+    1. Name each file according to its group_id, but don't worry too much about the name right now, because the file will be renamed once the code runs.
+    1. Rename Sheet1 to the value specified for view_sheet_name in the params.yaml file in the GitHub repository, e.g., "Cases".
+    1. Copy the URL for each view file into the appropriate row of the file_url column of the groups worksheet.
 
 ## 5. (TODO) Update the GitHub repository
 
