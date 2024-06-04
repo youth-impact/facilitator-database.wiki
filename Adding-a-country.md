@@ -33,7 +33,6 @@ Replace {{country}} with the name of the country, as appropriate.
 1. In fac_db_{{country}}_testing_main, make the following changes:
     1. In the github worksheet:
         1. Cell below enabled: 0
-        1. environment
         1. Click on the cell below country, click on the pencil, replace "Botswana" with {{country}}, click Done, then change the cell's value to {{country}}.
         1. Click on the cell below environment, click on the pencil, replace "production" with "testing", click Done, then change the cell's value to testing.
     1. In the groups worksheet: delete the values in the file_url column.
@@ -53,7 +52,7 @@ Replace {{country}} with the name of the country, as appropriate.
         1. Select event type: On change
         1. Failure notification settings: Notify me immediately
         1. Click Save.
-    1. In the window that pops up, choose the data-traffic@youth-impact.org account, click Advanced, click “Go to webhook (unsafe)”, then click Allow.
+    1. In the window that pops up, choose the data-traffic@youth-impact.org account, click Advanced, click "Go to webhook (unsafe)", then click Allow.
 1. In fac_db_{{country}}_testing_main:
     1. Click on Extensions → Apps Script.
     1. Rename the Apps Script to webhook_{{country}}_testing_main.
@@ -63,19 +62,18 @@ Replace {{country}} with the name of the country, as appropriate.
         1. Select event type: On change
         1. Failure notification settings: Notify me immediately
         1. Click Save.
-    1. In the window that pops up, choose the data-traffic@youth-impact.org account, click Advanced, click “Go to webhook (unsafe)”, then click Allow.
-
+    1. In the window that pops up, choose the data-traffic@youth-impact.org account, click Advanced, click "Go to webhook (unsafe)", then click Allow.
 
 ====================
 
-## 4. Set up the views Google Sheets
+## 4. (TODO) Set up the views Google Sheets
 
 1. In the mfl_test Google Drive folder, create a blank spreadsheet for each group in the groups sheet of the mfl_test_main file.
     1. Name each file according to its group_id.
     1. Rename Sheet1 to the value specified for view_sheet_name in the params.yaml file in the GitHub repository, e.g., “Cases”.
 1. Copy the URL for each view file into the appropriate row of the file_url column of the groups sheet of the mfl_test_main file.
 
-## 5. Update the GitHub repository
+## 5. (TODO) Update the GitHub repository
 
 1. Go to https://github.com/youth-impact/facilitator_database.
 1. On the repository’s main page, click on the params folder, then click on the params.yaml file.
@@ -84,24 +82,34 @@ Replace {{country}} with the name of the country, as appropriate.
     1. Replace the URL for main_file_url with the URL for the mfl_test_main file.
     1. Replace the URL for mirror_file_url with the URL for the mfl_test_mirror file.
     1. At the bottom of the page, click Commit changes.
-1. On the repository’s main page, click Actions, then click “I understand my workflows, go ahead and enable them”.
 
 ## 6. Set up cloud publishing in SurveyCTO
 
-1. Sign into [https://young1ovedata.surveycto.com/](https://young1ovedata.surveycto.com/).
-1. Click on “4. Export”, then scroll down and click “Advanced: publishing form and dataset data to the cloud”. If necessary, click “Click to enable this feature”.
-1. Next to the appropriate dataset, click Configure.
-1. Next to GOOGLE SPREADSHEETS, click “+ Add connection”.
-1. If a window pops up, choose the data-traffic@youth-impact.org account and click Allow.
-1. Click “Select a Google Spreadsheet” and select the mfl_test_main file.
-1. In the box for the New Google Spreadsheets connection:
-    1. Click “Add all” for field mapping.
-    1. For “Dataset field to identify unique records (optional)”, select “id”.
-    1. Check “Publish existing data?”.
-    1. Click Save.
+1. Sign into https://young1ovedata.surveycto.com.
+1. Click on "4. Export", then scroll down and click "Advanced: publishing form and dataset data to the cloud". If necessary, click "Click to enable this feature".
+1. Next to the new country's production dataset, click Configure.
+    1. Next to GOOGLE SPREADSHEETS, click "+ Add connection".
+    1. If a window pops up, choose the data-traffic@youth-impact.org account and click Allow.
+    1. Click "Select a Google Spreadsheet" and select the fac_db_{{country}}_production_main file.
+    1. In the box for the New Google Spreadsheets connection:
+        1. Click "Add all" for field mapping.
+        1. For "Dataset field to identify unique records (optional)", select id.
+        1. Check "Publish existing data?".
+        1. Click Save.
+1. Next to the new country's testing dataset, click Configure.
+    1. Next to GOOGLE SPREADSHEETS, click "+ Add connection".
+    1. If a window pops up, choose the data-traffic@youth-impact.org account and click Allow.
+    1. Click "Select a Google Spreadsheet" and select the fac_db_{{country}}_testing_main file.
+    1. In the box for the New Google Spreadsheets connection:
+        1. Click "Add all" for field mapping.
+        1. For "Dataset field to identify unique records (optional)", select id.
+        1. Check "Publish existing data?".
+        1. Click Save.
 
-## 7. Enable the replicated system
+## 7. Enable the systems
 
-1. In the github sheet of the mfl_test_main file, change the value below enabled from 0 to 1.
-2. Sign out of data-traffic@youth-impact.org’s Google account.
-3. Sit back and relax.
+1. In the github worksheet of fac_db_{{country}}_testing_main, change the value below enabled from 0 to 1.
+1. In the github worksheet of fac_db_{{country}}_production_main, change the value below enabled from 0 to 1.
+1. Verify that the GitHub Actions runs complete successfully.
+1. Sign out of data-traffic@youth-impact.org’s Google account.
+1. Enjoy the rest of the day.
