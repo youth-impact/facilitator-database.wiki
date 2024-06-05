@@ -120,7 +120,7 @@ Replace [Country] with the name of the country, as appropriate.
 1. Click Create pull request, then again click Create pull request.
 1. In the github worksheet of fac-db-[Country]-test-main, change the value below enabled from 0 to 1.
 1. Verify that the GitHub Actions run completes successfully.
-1. Merge the pull request.
+1. Click Merge pull request and Confirm merge.
 1. In the github worksheet of fac-db-[Country]-prod-main, change the value below enabled from 0 to 1.
 1. Verify that the GitHub Actions run completes successfully.
 1. Sign out of data-traffic@youth-impact.org's Google account.
