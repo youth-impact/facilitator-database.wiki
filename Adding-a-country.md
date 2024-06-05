@@ -1,6 +1,6 @@
 Replace [Country] with the name of the country, as appropriate.
 
-## 1. Set up the Google Drive folders
+## Set up the Google Drive folders
 
 1. Sign out of all Google accounts.
 1. Sign into data-traffic@youth-impact.org's Google Drive.
@@ -9,7 +9,7 @@ Replace [Country] with the name of the country, as appropriate.
 1. In the fac-db-[Country]-prod folder, create a blank spreadsheet named fac-db-[Country]-prod-mirror.
 1. In the fac-db-[Country]-test folder, create a blank spreadsheet named fac-db-[Country]-test-mirror.
 
-## 1. Set up the main Google Sheets
+## Set up the main Google Sheets
 
 1. In the fac-db-botswana-prod folder, open the facilitator_database_main Google Sheet.
 1. Click on File → Make a copy.
@@ -41,7 +41,7 @@ Replace [Country] with the name of the country, as appropriate.
     1. Use the instructions in the Maintenance section above to make any desired changes to the other worksheets. For example, you may wish to remove most of the groups and most or all of the viewers.
     1. Click on Share and add your Youth Impact Google account as an Editor.
 
-## 2. Set up the Apps Scripts
+## Set up the Apps Scripts
 
 1. In fac-db-[Country]-prod-main:
     1. Click on Extensions → Apps Script.
@@ -64,9 +64,7 @@ Replace [Country] with the name of the country, as appropriate.
         1. Click Save.
     1. In the window that pops up, choose the data-traffic@youth-impact.org account, click Advanced, click "Go to webhook (unsafe)", then click Allow.
 
-====================
-
-## 4. Set up the views Google Sheets
+## Set up the views Google Sheets
 
 1. In the fac-db-[Country]-prod folder, create a blank spreadsheet for each group in the groups worksheet of fac-db-[Country]-prod-main.
     1. Name each file according to its group_id, but don't worry too much about the name right now, because the file will be renamed once the code runs.
@@ -77,25 +75,7 @@ Replace [Country] with the name of the country, as appropriate.
     1. Rename Sheet1 to the value specified for view_sheet_name in the params.yaml file in the GitHub repository, e.g., "Cases".
     1. Copy the URL for each view file into the appropriate row of the file_url column of the groups worksheet.
 
-## 5. Update the GitHub repository
-
-1. Go to https://github.com/youth-impact/facilitator-database.
-1. Select the testing branch and click on the params.yaml file.
-1. Click the pencil, in order to modify the file.
-1. Copy the lines below and paste them into the bottom of the Edit file box. In the first line below, replace [Country] with the name of the country, then copy and paste the URLs of the respective Google Sheets where indicated.
-```
-[Country]:
-  production:
-    main_file_url: <URL of fac-db-[Country]-prod-main>
-    mirror_file_url: <URL of fac-db-[Country]-prod-mirror>
-  testing:
-    main_file_url: <URL of fac-db-[Country]-test-main>
-    mirror_file_url: <URL of fac-db-[Country]-test-mirror>
-
-```
-1. At the bottom of the page, click Commit changes.
-
-## 6. Set up cloud publishing in SurveyCTO
+## Set up cloud publishing in SurveyCTO
 
 1. Sign into https://young1ovedata.surveycto.com.
 1. Click on "4. Export", then scroll down and click "Advanced: publishing form and dataset data to the cloud". If necessary, click "Click to enable this feature".
@@ -118,10 +98,30 @@ Replace [Country] with the name of the country, as appropriate.
         1. Check "Publish existing data?".
         1. Click Save.
 
-## 7. Enable the environments
+## Update the GitHub repository
 
+1. Go to https://github.com/youth-impact/facilitator-database.
+2. Select the testing branch and click on the params.yaml file.
+3. Click the pencil, in order to modify the file.
+4. Copy the lines below and paste them into the bottom of the Edit file box. In the first line below, replace [Country] with the name of the country. Copy and paste the URLs of the respective Google Sheets where indicated. Do not delete the empty last line.
+```
+[Country]:
+  production:
+    main_file_url: <URL of fac-db-[Country]-prod-main>
+    mirror_file_url: <URL of fac-db-[Country]-prod-mirror>
+  testing:
+    main_file_url: <URL of fac-db-[Country]-test-main>
+    mirror_file_url: <URL of fac-db-[Country]-test-mirror>
+
+```
+1. Click Commit changes, then in the window that pops up, click Commit changes.
+1. Click on Pull requests, then click New pull request.
+1. Select "base: main → compare: testing". Verify that the changes shown match the changes just made to params.yaml.
+1. Click Create pull request, then again click Create pull request.
 1. In the github worksheet of fac-db-[Country]-test-main, change the value below enabled from 0 to 1.
+1. Verify that the GitHub Actions run completes successfully.
+1. Merge the pull request.
 1. In the github worksheet of fac-db-[Country]-prod-main, change the value below enabled from 0 to 1.
-1. Verify that the GitHub Actions runs complete successfully.
+1. Verify that the GitHub Actions run completes successfully.
 1. Sign out of data-traffic@youth-impact.org's Google account.
 1. Enjoy the rest of the day.
