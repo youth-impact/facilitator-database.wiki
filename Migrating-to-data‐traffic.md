@@ -47,25 +47,21 @@ Completed May 27 - June 4, 2024.
 1. Update the git repository:
     1. Check out the testing branch.
     1. Make the following replacements:
-
         | file | old | new |
         | ---- | --- | --- |
         | code/setup.R | youthimpactautomation@gmail.com | data-traffic@youth-impact.org |
         | .github/workflows/ci.yaml | from: Youth Impact Automation <youthimpactautomation@gmail.com> | from: Youth Impact Data Traffic |
         | .github/workflows/ci.yaml | Youth Impact Automation | Youth Impact Data Traffic |
-
     1. Run the code locally to confirm it works. If necessary, authenticate in the browser.
     1. Commit and push.
     1. Disable and re-enable the testing environment, and confirm that the GitHub Actions run completes successfully.
     1. Create a pull request and merge it.
     1. Disable and re-enable the production environment, and confirm that the GitHub Actions run completes successfully.
 1. In the GitHub repository’s Wiki, make the following replacements:
-
     | old | new |
     | --- | --- |
     | youthimpactautomation@gmail.com | data-traffic@youth-impact.org |
     | googledrive@youth-impact-360318.iam.gserviceaccount.com | facilitator-database-user@youth-impact-425012.iam.gserviceaccount.com |
     | youth-impact-360318-27f76eed7e29.json | youth-impact-425012-89d13218c49d.json |
     | (on home page) | In each group’s Google Sheet, go to Tools → Activity dashboard → Viewer trend. Unfortunately there’s no way to export the data. |
-
 1. Go to data-traffic’s gmail account and set up email forwarding to jake@agency.fund and eberkhout@youth-impact.org.
