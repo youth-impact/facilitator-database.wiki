@@ -1,4 +1,4 @@
-Replace [Country] with the name of the country, as appropriate.
+In the steps below, replace [Country] with the name of the country, as appropriate.
 
 ## Set up the Google Drive folders
 
