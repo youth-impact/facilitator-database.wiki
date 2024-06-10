@@ -1,4 +1,4 @@
-_This section is kept for archival purposes, but should no longer be necessary, as the system now includes separate environments for production and testing._
+_This section is kept for archival purposes, but should no longer be necessary, as the system now includes separate environments for production and testing, and allows creation of new countries._
 
 ## 0. Do not replicate these important steps
 
