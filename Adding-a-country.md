@@ -34,7 +34,7 @@ In the steps below, replace [Country] with the name of the country, as appropria
     1. In the github worksheet:
         1. Cell below enabled: 0
         1. Click on the cell below country, click on the pencil, replace "Botswana" with [Country], click Done, then change the cell's value to [Country].
-        1. Click on the cell below environment, click on the pencil, replace "prod" with "test", click Done, then change the cell's value to test.
+        1. Click on the cell below environment, click on the pencil, replace "production" with "testing", click Done, then change the cell's value to test.
     1. In the groups worksheet: delete the values in the file_url column.
     1. In the data worksheet: select all and delete.
     1. In the documentation worksheet: delete all but the URL in the top-left cell.
