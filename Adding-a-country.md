@@ -104,16 +104,17 @@ In the steps below, replace [Country] with the name of the country, as appropria
 1. Switch from the main branch to the testing branch.
 1. Click on the params.yaml file.
 1. Click the pencil, in order to modify the file.
-1. Copy the lines below and paste them into the bottom of the Edit file box. In the first line below, replace [Country] with the name of the country. Copy and paste the URLs of the respective Google Sheets where indicated. Do not delete the empty last line.
+1. Copy the lines below and paste them into the bottom of the Edit file box. Replace [Country] with the name of the country. Copy and paste the URLs of the respective Google Sheets where indicated. Do not delete the empty last line.
     ```
-    [Country]:
-      production:
+      - country: [Country]
+        environment: production
         main_file_url: <URL of fac-db-[Country]-prod-main>
         mirror_file_url: <URL of fac-db-[Country]-prod-mirror>
-      testing:
+     -  country: [Country]
+        environment: testing
         main_file_url: <URL of fac-db-[Country]-test-main>
         mirror_file_url: <URL of fac-db-[Country]-test-mirror>
-    
+
     ```
 1. Click Commit changes, then in the window that pops up, click Commit changes.
 1. Click on Pull requests, then click New pull request.
