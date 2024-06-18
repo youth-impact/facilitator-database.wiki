@@ -101,7 +101,8 @@ In the steps below, replace [Country] with the name of the country, as appropria
 ## Update the GitHub repository
 
 1. Go to https://github.com/youth-impact/facilitator-database.
-1. Select the testing branch and click on the params.yaml file.
+1. Switch from the main branch to the testing branch.
+1. Click on the params.yaml file.
 1. Click the pencil, in order to modify the file.
 1. Copy the lines below and paste them into the bottom of the Edit file box. In the first line below, replace [Country] with the name of the country. Copy and paste the URLs of the respective Google Sheets where indicated. Do not delete the empty last line.
     ```
